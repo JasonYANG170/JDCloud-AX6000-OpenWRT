@@ -1,3 +1,5 @@
+[简体中文](README.md) | [English](README_en.md)
+
 # ImmortalWrt Build - JDCloud RE-CP-03
 
 为京东云百里 (JDCloud RE-CP-03) 构建 ImmortalWrt 固件
